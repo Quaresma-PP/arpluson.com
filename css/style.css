@@ -481,6 +481,19 @@ hr {
 } 
 
 @media screen and (max-width: 600px) {
+   .titulo{
+      text-align: center;
+   }
+
+   .espaco-avaliacoes,
+   .espaco-frete{
+      display: none;
+   }
+
+   .img-conteudo.img-resfriamento{
+      width: 100%;
+   }
+
 
    .img-reclame{
       display: block;
