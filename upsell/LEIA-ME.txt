@@ -1,0 +1,39 @@
+ENTREGA AO DESENVOLVEDOR — UPSELL
+
+Página estática responsiva em português, sem dependências ou etapa de build.
+Abra index.html para visualizar. Publique esta pasta mantendo a estrutura.
+
+ARQUIVOS
+index.html: conteúdo semântico e copy editável.
+styles.css: layout desktop/mobile.
+config.js: destinos de aceite e recusa.
+script.js: ações dos botões e mensagem do modo de prévia.
+assets/referencia-visual.png: imagem gerada da proposta aprovada.
+
+INTEGRAÇÃO OBRIGATÓRIA ANTES DE PUBLICAR
+1. Configure acceptUrl e declineUrl em config.js com os destinos oficiais.
+2. Caso o checkout use SDK de upsell de um clique, substitua continueTo no
+   script.js pelo fluxo oficial. Valide o pedido e o preço no servidor/plataforma.
+3. O aceite deve acrescentar somente UMA unidade por R$ 167, com frete grátis.
+   Não reprocessar a compra original. Tratar falhas, cliques repetidos e retorno.
+4. Confirme a garantia incondicional de 90 dias e a restrição da oferta à página.
+   O HTML sozinho não impede retorno nem controla elegibilidade; implementar
+   essa regra no checkout/servidor ou ajustar a copy à regra efetivamente aplicada.
+5. Teste aceite, recusa, cobrança, retorno e mobile no ambiente da plataforma.
+
+Sem configuração, ambos os botões mostram uma mensagem de prévia e não cobram.
+Não há temporizador, analytics, cookies ou serviços externos neste pacote.
+A meta robots noindex/nofollow é intencional para uma página de pós-compra.
+
+IMAGEM
+A faixa visual preserva exatamente as cenas do mockup por enquadramento CSS
+(.lifestyle), usando a imagem original sem alteração. O restante da página é
+HTML real, não uma captura de tela. Ao substituir a imagem por uma foto final,
+use a proporção 980:442 e remova position/width/left/top de .lifestyle img,
+substituindo por width:100%;height:100%;object-fit:cover;position:static.
+As cenas são ilustrativas geradas por IA; conferir escala e aparência do produto.
+
+HTML AVULSO
+O arquivo upsell-preview.html, entregue fora do ZIP, incorpora CSS, scripts e
+imagem para abrir sem dependências. Para manutenção/publicação, prefira este
+pacote separado. Ambos apresentam o mesmo conteúdo e as mesmas ações de prévia.
