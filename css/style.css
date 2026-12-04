@@ -415,6 +415,17 @@ hr {
    margin-top: 30px;
 }
 
+/* Mobile: 1 unidade fica acima de 2 unidades (desktop mantém a ordem original) */
+@media screen and (max-width: 767.98px) {
+   .kit-um {
+      order: 1;
+   }
+
+   .kit-dois {
+      order: 2;
+   }
+}
+
 .topo-55{
    background-color: #fff;
    padding-top: 40px;
